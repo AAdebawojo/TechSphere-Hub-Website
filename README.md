@@ -24,7 +24,7 @@ The structure below shows the **published repository root**. Copy the **contents
 |-- ba courses.html        # Business Analysis Bootcamp
 |-- da courses.html        # Data Analyst Bootcamp
 |-- qa courses.html        # QA Testing Bootcamp
-|-- dm courses.html        # Digital Marketing Bootcamp
+|-- dm courses.html        # Digital & AI Marketing Bootcamp
 |-- privacy_policy.html    # Privacy Policy
 |-- refund_policy.html     # Refund Policy
 |-- terms.html             # Terms & Conditions
@@ -44,6 +44,19 @@ The structure below shows the **published repository root**. Copy the **contents
 |-- images/                # Logo, programme and section images
 |   |-- blog/              # Article cover images
 ```
+
+The downloadable redesign package also contains **local support folders**, separate from the website:
+
+| Folder or file | Purpose |
+|---|---|
+| `tools/blog-editor.html` | Local editor for writing and updating articles |
+| `tools/techsphere-blog-backup.json` | Editable backup of the ten supplied articles |
+| `articles-source/` | Formatted article text in Markdown |
+| `original-backup/` | Original website archive and supplied blog assets |
+| `START-HERE.html` | Local guide to reviewing the website and editor |
+
+Keep these support files on your computer. **Upload only the website contents and this README to the public website repository.**
+
 ---
 
 ## 📄 Pages Overview
@@ -77,7 +90,7 @@ The structure below shows the **published repository root**. Copy the **contents
 - **Data Analyst Bootcamp** — `da courses.html`
 - **Business Analysis Bootcamp** — `ba courses.html`
 - **QA Testing Bootcamp** — `qa courses.html`
-- **Digital Marketing Bootcamp** — `dm courses.html`
+- **Digital & AI Marketing Bootcamp** — `dm courses.html`
 
 Each course page includes:
 
